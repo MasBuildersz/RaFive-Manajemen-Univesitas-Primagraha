@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anggota - RaFive Manajemen</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/anggota.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-wrapper">
+        <div class="background-image"></div>
+        <div class="grid-overlay"></div>
+        <div class="gradient-overlay"></div>
+        <div id="header-container"></div>
+
+        <main style="padding-top:90px" class="anggota-page">
+            <div class="page-header">
+                <h1>Anggota Kelas</h1>
+            </div>
+
+            <div class="slider-wrapper">
+                <button class="slider-btn prev-btn desktop-only" id="prevBtn" aria-label="Previous">&#8592;</button>
+                <div class="slider-viewport">
+                    <div class="anggota-slider" id="anggotaSlider"></div>
+                </div>
+                <button class="slider-btn next-btn desktop-only" id="nextBtn" aria-label="Next">&#8594;</button>
+            </div>
+
+            <div class="slider-nav-bar">
+                <button class="slider-btn mobile-only" id="prevBtnMobile" aria-label="Previous">&#8592;</button>
+                <div class="slider-indicators" id="sliderIndicators"></div>
+                <button class="slider-btn mobile-only" id="nextBtnMobile" aria-label="Next">&#8594;</button>
+            </div>
+        </main>
+
+        <div id="footer-container"></div>
+    </div>
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal-card">
+            <button class="modal-close" id="modalClose" aria-label="Tutup">&times;</button>
+            <div class="modal-avatar" id="modalAvatar"></div>
+            <h2 class="modal-nama" id="modalNama"></h2>
+            <hr class="modal-divider">
+            <p class="modal-desc" id="modalDesc"></p>
+        </div>
+    </div>
+    <script src="js/anggota.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

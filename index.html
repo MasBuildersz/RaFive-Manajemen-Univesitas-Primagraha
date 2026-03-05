@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RaFive Manajemen - Beranda</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/anggota.css">
+    <link rel="stylesheet" href="css/gallery.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        html { scroll-behavior: smooth; }
+        .injected-section {
+            padding: 80px 20px;
+            position: relative;
+            z-index: 1;
+            border-top: 1px solid rgba(255, 255, 255, 0.06);
+            visibility: hidden;
+            min-height: 0;
+            overflow: hidden;
+        }
+        .injected-section.ready {
+            visibility: visible;
+            overflow: visible;
+        }
+        .injected-section .anggota-page,
+        .injected-section .gallery-page {
+            padding-top: 0 !important;
+        }
+    </style>
+</head>
+<body>
+    <div class="background-wrapper">
+        <div class="background-image"></div>
+        <div class="grid-overlay"></div>
+        <div class="gradient-overlay"></div>
+        <div id="header-container"></div>
+        <section id="beranda">
+            <main style="padding-top:90px" class="home-page">
+                <div class="hero">
+                    <div class="hero-content">
+                        <div class="hero-badge fade-in-up delay-1">
+                            <span class="badge-dot"></span>
+                            <span>Kelas Angkatan 2023 – 2026</span>
+                        </div>
+                        <h1 class="hero-title">
+                            <span class="title-line fade-in-up delay-2">RaFive</span>
+                            <span class="title-accent fade-in-up delay-3">Manajemen</span>
+                        </h1>
+                        <p class="hero-desc fade-in-up delay-4">
+                            Website resmi kelas RaFive — temukan profil <strong>Anggota</strong> &amp; <strong>Gallery</strong> kegiatan kelas kami.
+                        </p>
+                        <p class="hero-sub fade-in-up delay-5">
+                            Bersama membangun <em>leadership</em>, kreativitas, dan kerjasama tim yang solid.
+                        </p>
+                        <div class="hero-cta fade-in-up delay-6">
+                            <a href="#anggota" class="btn-primary">Lihat Anggota</a>
+                            <a href="#gallery" class="btn-ghost">Gallery Kelas</a>
+                        </div>
+                    </div>
+
+                    <div class="hero-deco deco-1"></div>
+                    <div class="hero-deco deco-2"></div>
+                    <div class="hero-deco deco-3"></div>
+                </div>
+            </main>
+        </section>
+        <section id="anggota" class="injected-section"></section>
+        <section id="gallery" class="injected-section"></section>
+        <div id="footer-container"></div>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+</html>
